@@ -1,0 +1,20 @@
+body{
+    font-family: arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+#flex{
+    display: flex;
+    background-color: aqua;
+}
+#grid{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    background-color: lightgreen;
+}
+@media (max-width:380px){
+    #flex{
+        flex-direction: column;
+        background-color: lightcoral;
+    }
+}
